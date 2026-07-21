@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dä Walliser – Musik aus Leidenschaft</title>
+  <meta name="description" content="Dä Walliser – stimmungsvolle Live-Musik mit Akkordeon für Hotels, Restaurants, Geburtstage, Firmenanlässe und Feste in der Schweiz.">
+  <style>
+    :root {
+      --bg: #f7f3ea;
+      --card: #ffffff;
+      --text: #252525;
+      --accent: #9d2f2f;
+      --gold: #c59a3c;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #2d2d2d, #5c1e1e);
+      color: white;
+      padding: 18px 24px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    nav {
+      max-width: 1100px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    nav strong { font-size: 1.25rem; }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 16px;
+      font-weight: bold;
+    }
+    .hero {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 60px 24px;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 40px;
+      align-items: center;
+    }
+    .hero h1 {
+      font-size: clamp(2.3rem, 6vw, 4.5rem);
+      margin: 0 0 12px;
+      line-height: 1.05;
+    }
+    .hero h2 {
+      color: var(--accent);
+      margin-top: 0;
+      font-size: 1.7rem;
+    }
+    .hero img {
+      width: 100%;
+      max-height: 560px;
+      object-fit: contain;
+      border-radius: 18px;
+      box-shadow: 0 14px 36px rgba(0,0,0,.22);
+      background: white;
+    }
+    .button {
+      display: inline-block;
+      background: var(--accent);
+      color: white;
+      text-decoration: none;
+      padding: 14px 22px;
+      border-radius: 999px;
+      margin-top: 16px;
+      font-weight: bold;
+    }
+    section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 56px 24px;
+    }
+    h2.section-title {
+      font-size: 2rem;
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+    .card {
+      background: var(--card);
+      border-radius: 16px;
+      padding: 26px;
+      box-shadow: 0 8px 22px rgba(0,0,0,.08);
+    }
+    .card h3 { color: var(--accent); margin-top: 0; }
+    .highlight {
+      background: #efe4cf;
+      border-radius: 18px;
+      padding: 34px;
+    }
+    .contact {
+      background: #262626;
+      color: white;
+      border-radius: 18px;
+      padding: 34px;
+      text-align: center;
+    }
+    .contact a { color: #ffd77e; }
+    footer {
+      text-align: center;
+      padding: 28px;
+      color: #666;
+    }
+    @media (max-width: 800px) {
+      .hero { grid-template-columns: 1fr; }
+      .cards { grid-template-columns: 1fr; }
+      nav div { display: flex; flex-wrap: wrap; gap: 10px; }
+      nav a { margin-left: 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <strong>Dä Walliser</strong>
+      <div>
+        <a href="#ueber-mich">Über mich</a>
+        <a href="#angebot">Musikangebot</a>
+        <a href="#hotels">Hotels</a>
+        <a href="#kontakt">Kontakt</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <h1>Dä Walliser</h1>
+        <h2>Musik aus Leidenschaft</h2>
+        <p>
+          Stimmungsvolle Live-Musik mit Akkordeon für Hotels, Restaurants,
+          Geburtstage, Firmenanlässe, Vereinsfeste und private Feiern.
+        </p>
+        <p>
+          Volksmusik, Schlager, Oldies, Tanz- und Partyhits – mit Herz,
+          Freude und echter Nähe zum Publikum.
+        </p>
+        <a class="button" href="tel:+41783042209">Jetzt anfragen: 078 304 22 09</a>
+      </div>
+      <img src="werbung-roland.png" alt="Dä Walliser mit Akkordeon">
+    </section>
+
+    <section id="ueber-mich">
+      <h2 class="section-title">Über mich</h2>
+      <div class="highlight">
+        <p>
+          Mein Name ist Roland Anthamatten. Als «Dä Walliser» unterhalte ich
+          mein Publikum mit vielseitiger Live-Musik und viel Leidenschaft.
+          Mein Ziel ist es, für jeden Anlass die passende Stimmung zu schaffen –
+          gemütlich, schwungvoll oder festlich.
+        </p>
+      </div>
+    </section>
+
+    <section id="angebot">
+      <h2 class="section-title">Mein Musikangebot</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Volksmusik</h3>
+          <p>Traditionelle und volkstümliche Klänge für gemütliche Stunden und gesellige Runden.</p>
+        </div>
+        <div class="card">
+          <h3>Schlager & Oldies</h3>
+          <p>Bekannte Melodien zum Mitsingen, Tanzen und Erinnern.</p>
+        </div>
+        <div class="card">
+          <h3>Party & Stimmung</h3>
+          <p>Schwungvolle Unterhaltung für Feste, Feiern und besondere Momente.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="hotels">
+      <h2 class="section-title">Für Hotels und Restaurants</h2>
+      <div class="highlight">
+        <p>
+          Live-Musik macht einen Hotelabend, eine Gruppenreise oder ein Fest
+          zu einem besonderen Erlebnis. Ich biete passende musikalische
+          Unterhaltung für Hotelgäste, Terrassenkonzerte, Themenabende,
+          Sommerfeste und Gesellschaften.
+        </p>
+        <p>
+          Gerne bespreche ich mit Ihnen ein Programm, das zu Ihrem Haus,
+          Ihren Gästen und Ihrem Anlass passt.
+        </p>
+      </div>
+    </section>
+
+    <section id="kontakt">
+      <div class="contact">
+        <h2>Kontakt</h2>
+        <p><strong>Roland Anthamatten – «Dä Walliser»</strong></p>
+        <p>Telefon: <a href="tel:+41783042209">078 304 22 09</a></p>
+        <p>Facebook: Dä Walliser – live mit Herz & Leidenschaft</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Dä Walliser – Musik aus Leidenschaft
+  </footer>
+</body>
+</html>
